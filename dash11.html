@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Dashboard</title>
+    <style>
+        /* Modern Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Using a gradient to give the green more depth */
+            background: linear-gradient(135deg, #3a9232 0%, #245e1f 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden; /* Clean full-screen look */
+        }
+
+        /* Main container */
+        .container {
+            text-align: center;
+            color: #ffffff;
+            width: 100%;
+            max-width: 900px;
+            padding: 40px;
+        }
+
+        /* Title with subtle entrance animation */
+        .title {
+            font-size: 5rem;
+            font-style: italic;
+            font-weight: 300;
+            margin-bottom: 40px;
+            letter-spacing: -1px;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        /* Subtitle */
+        .subtitle {
+            font-size: 2.2rem;
+            font-style: italic;
+            margin-bottom: 60px;
+            opacity: 0.9;
+            font-weight: 400;
+            position: relative;
+            display: inline-block;
+        }
+
+        .subtitle::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 25%;
+            width: 50%;
+            height: 2px;
+            background: rgba(255,255,255,0.3);
+        }
+
+        /* Product list Grid - Better for Full Screen */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 80px;
+        }
+
+        .products p {
+            font-size: 1.5rem;
+            font-style: italic;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            cursor: default;
+        }
+
+        .products p:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px);
+        }
+
+        /* Button Refinement */
+        .btn {
+            padding: 18px 60px;
+            font-size: 1.4rem;
+            font-style: italic;
+            font-weight: bold;
+            color: #3a9232;
+            background-color: #ffffff;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            text-transform: lowercase; /* Matches your "get start" style */
+        }
+
+        /* Button hover effect */
+        .btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            background-color: #f0f0f0;
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive adjustment */
+        @media (max-width: 600px) {
+            .title { font-size: 3rem; }
+            .products { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1 class="title">welcome to e_commerce</h1>
+
+    <h2 class="subtitle">our products</h2>
+
+    <div class="products">
+        <p>laptop and desktop</p>
+        <p>smartphone</p>
+        <p>printers</p>
+        <p>scanners</p>
+        <p>speakers</p>
+    </div>
+
+    <button class="btn" onclick="window.location.href='login.html'">get start</button>
+</div>
+
+</body>
+</html>

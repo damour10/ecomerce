@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Electronic Devices Shop</title>
+
+  <style>
+    /* Reset and Typography */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      /* A dynamic green gradient that fits your brand */
+      background: linear-gradient(135deg, #2f8f2f 0%, #1e5a1e 100%);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    /* Centered Login Card */
+    .login-card {
+      width: 100%;
+      max-width: 450px;
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+      padding: 50px 40px;
+      text-align: center;
+      position: relative;
+      animation: slideUp 0.6s ease-out;
+    }
+
+    .login-card h1 {
+      color: #3aa33a;
+      font-size: 2.5rem;
+      font-style: italic;
+      font-weight: 600;
+      margin-bottom: 10px;
+      text-transform: lowercase;
+    }
+
+    .subtitle {
+      color: #777;
+      margin-bottom: 40px;
+      font-size: 0.9rem;
+    }
+
+    /* Input Styling */
+    .input-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    .login-card input {
+      width: 100%;
+      padding: 15px 20px;
+      border-radius: 50px;
+      border: 1px solid #ddd;
+      outline: none;
+      font-size: 1rem;
+      transition: border-color 0.3s;
+      background-color: #f9f9f9;
+    }
+
+    .login-card input:focus {
+      border-color: #3aa33a;
+      background-color: #fff;
+    }
+
+    /* Button Styling */
+    .login-card button {
+      width: 100%;
+      padding: 15px;
+      margin-top: 10px;
+      border-radius: 50px;
+      border: none;
+      background: #2f8f2f;
+      color: white;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      box-shadow: 0 4px 12px rgba(47, 143, 47, 0.3);
+    }
+
+    .login-card button:hover {
+      background: #267a26;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(47, 143, 47, 0.4);
+    }
+
+    .login-card button a {
+      color: white;
+      text-decoration: none;
+      display: block;
+    }
+
+    /* Links */
+    .forgot {
+      display: inline-block;
+      margin-top: 15px;
+      color: #3aa33a;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-style: italic;
+    }
+
+    .forgot:hover {
+      text-decoration: underline;
+    }
+
+    .register-text {
+      margin-top: 40px;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .register-text a {
+      color: #00bcd4;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Desktop Navigation Controls */
+    .back-btn {
+      position: fixed;
+      top: 30px;
+      left: 30px;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(5px);
+      color: white;
+      padding: 10px 25px;
+      font-style: italic;
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      transition: background 0.3s;
+    }
+
+    .back-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    /* Animations */
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="dash11.html" class="back-btn">← back</a>
+
+  <div class="login-card">
+    <h1>log in</h1>
+    <p class="subtitle">Enter your credentials to access your shop</p>
+
+    <form>
+      <div class="input-group">
+        <input type="email" placeholder="email address" required>
+      </div>
+      <div class="input-group">
+        <input type="password" placeholder="password" required>
+      </div>
+      
+      <button type="submit">
+        <a href="product.html">log in</a>
+      </button>
+    </form>
+
+    <a href="reg.html" class="forgot">forgot password?</a>
+
+    <div class="register-text">
+      don't have an account? <a href="reg.html">register</a>
+    </div>
+  </div>
+
+</body>
+</html>

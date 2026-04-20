@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Information Form</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+}
+
+.app-container {
+    background-color: #fff;
+  min-height: 95vh;
+    border: 1px solid #3a9232;
+    
+}
+
+
+.header {
+    background-color: #3a9232;
+    padding: 15px 20px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.contact-link {
+    color: white;
+    text-decoration: none;
+    font-style: italic;
+    font-size: 1.6rem;
+}
+
+.user-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.user-icon {
+    background: white;
+    color: black;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-content {
+    padding: 20px;
+    flex-grow: 1;
+}
+
+.form-title {
+    color: #3a9232;
+    font-weight: normal;
+    font-size: 1.6rem;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    color: #3a9232;
+    font-size: 1.5rem;
+    width: 45%;
+}
+
+
+.form-group label.small-label {
+    font-size: 1.2rem;
+}
+
+.form-group input {
+    width: 36%;
+    padding: 2px 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.footer {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn {
+    background-color: #3a9232;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    text-align: center;
+}
+
+.submit-btn {
+    padding: 8px 40px;
+}
+
+.logout-pill {
+    padding: 8px 25px;
+    border-radius: 25px; /* Pill shape for logout */
+}
+
+.btn:hover {
+    background-color: #2e7528;
+}
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="header">
+            <div class="header-nav">
+                <a href="contact.html" class="contact-link">contact</a>
+            </div>
+            <div class="user-profile">
+                <div class="user-icon">👤</div>
+                <span class="user-name">jean damour</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <h2 class="form-title">complete the following form</h2>
+
+            <form class="checkout-form">
+                <div class="form-group">
+                    <label>Names:</label>
+                    <input type="text" name="names">
+                </div>
+
+                <div class="form-group">
+                    <label>National id:</label>
+                    <input type="text" name="national_id">
+                </div>
+
+                <div class="form-group">
+                    <label>Tel No:</label>
+                    <input type="tel" name="tel_no">
+                </div>
+
+                <div class="form-group">
+                    <label>Amount:</label>
+                    <input type="number" name="amount">
+                </div>
+
+                <div class="form-group">
+                    <label>Provence:</label>
+                    <input type="text" name="provence">
+                </div>
+
+                <div class="form-group">
+                    <label>District:</label>
+                    <input type="text" name="district">
+                </div>
+
+                <div class="form-group">
+                    <label class="small-label">device code:</label>
+                    <input type="text" name="device_code">
+                </div>
+            </form>
+        </main>
+
+        <footer class="footer">
+            <button type="submit" class="btn submit-btn"><a href="paycomplete.html"> submit</a></button>
+            <a href="login.html" class="btn logout-pill">log out</a>
+        </footer>
+    </div>
+
+</body>
+</html>

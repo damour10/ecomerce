@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Electronic Devices Shop</title>
+    <style>
+        /* Modern Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif; /* Slightly more modern font stack */
+        }
+
+        body {
+            background-color: #e8e8e8; /* Slightly deeper background for contrast */
+            display: flex;
+            justify-content: center;
+            padding: 20px 0;
+        }
+
+        .app-container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 500px; /* Constrains width for a "mobile app" feel on desktop */
+            min-height: 90vh;
+            border-radius: 12px; /* Smoother edges */
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05); /* Soft depth */
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* Header Styling */
+        .header {
+            padding: 25px 25px 10px 25px;
+        }
+
+        .contact-header {
+            color: #3a9232;
+            text-decoration: none;
+            font-style: italic;
+            font-size: 1.6rem;
+            font-weight: bold;
+            opacity: 0.9;
+            letter-spacing: -0.5px;
+        }
+
+        /* Main Content */
+        .contact-main {
+            flex-grow: 1;
+            padding: 40px 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center; /* Centers content vertically */
+        }
+
+        .info-title {
+            color: #3a9232;
+            font-size: 1.5rem;
+            font-style: italic;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        .phone-number {
+            color: #3a9232;
+            font-size: 2.8rem; /* Made slightly bolder/larger for impact */
+            font-style: italic;
+            font-weight: bold;
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+
+        .meta-info {
+            color: #3a9232;
+            font-size: 1.3rem;
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        .meta-info p {
+            margin-bottom: 8px;
+        }
+
+        /* Feedback Section */
+        .thank-you-section {
+            margin-top: 60px;
+            text-align: left; /* Aligned with the rest of the text */
+            color: #3a9232;
+            font-size: 1.2rem;
+            font-style: italic;
+            border-top: 1px solid #eeeeee;
+            padding-top: 30px;
+        }
+
+        .thank-you-section p {
+            margin-bottom: 10px;
+            opacity: 0.8;
+        }
+
+        /* Footer / Logout */
+        .footer {
+            padding: 30px 25px;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .logout-pill {
+            background-color: #3a9232;
+            color: white;
+            text-decoration: none;
+            padding: 12px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(58, 146, 50, 0.2);
+        }
+
+        .logout-pill:hover {
+            background-color: #2e7528;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(58, 146, 50, 0.3);
+        }
+
+        .logout-pill:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="header">
+            <a href="#" class="contact-header">contact</a>
+        </header>
+
+        <main class="contact-main">
+            <section class="contact-info">
+                <h2 class="info-title">contact us on:</h2>
+                
+                <p class="phone-number">0734954976</p>
+                
+                <div class="meta-info">
+                    <p><strong>WhatsApp:</strong> 0734954976</p>
+                    <p><strong>e_mail:</strong> ishimweryayoj@gmail.com</p>
+                </div>
+            </section>
+
+            <section class="thank-you-section">
+                <p>good services provider!!!!!</p>
+                <p>thanks for welcoming!</p>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <a href="login.html" class="logout-pill">log out</a>
+        </footer>
+    </div>
+
+</body>
+</html>

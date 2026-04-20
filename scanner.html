@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scanners Shop for scnners</title>
+    <style>
+        /* Modern Desktop Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f4;
+            display: flex;
+            justify-content: center;
+        }
+
+        .app-container {
+            background-color: #fff;
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 0 40px rgba(0,0,0,0.05);
+        }
+
+        /* Desktop Header Style */
+        .header {
+            background-color: #3a9232;
+            padding: 20px 60px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-group {
+            display: flex;
+            gap: 30px;
+        }
+
+        .contact-link {
+            color: white;
+            text-decoration: none;
+            font-style: italic;
+            font-size: 1.2rem;
+            transition: opacity 0.3s;
+        }
+
+        .log-out-pill {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 8px 25px;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .log-out-pill:hover {
+            background-color: #cc3300;
+        }
+
+        .header-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .home-link {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border: 1px solid white;
+            padding: 6px 18px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .home-link:hover {
+            background: white;
+            color: #3a9232;
+        }
+
+        .user-profile {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .user-icon {
+            background: white;
+            color: #3a9232;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.3rem;
+        }
+
+        /* Main Content Grid */
+        .main-content {
+            padding: 60px;
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .category-title {
+            color: #3a9232;
+            font-weight: normal;
+            font-style: italic;
+            font-size: 3rem;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 15px;
+        }
+
+        /* 3-Column Desktop Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 50px;
+        }
+
+        .product-item {
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease;
+        }
+
+        .product-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .img-container {
+            border: 1px solid #eeeeee;
+            background-color: #fafafa;
+            width: 100%;
+            height: 280px; /* Enhanced height for desktop */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .img-container img {
+            max-width: 85%;
+            max-height: 85%;
+            object-fit: contain;
+        }
+
+        .price-bar {
+            background-color: #3a9232;
+            color: white;
+            width: 100%;
+            text-align: center;
+            padding: 15px;
+            margin-top: 15px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(58, 146, 50, 0.15);
+        }
+
+        /* Professional Footer */
+        .footer {
+            padding: 40px 60px;
+            display: flex;
+            justify-content: flex-end;
+            margin-top: auto;
+        }
+
+        .logout-btn-footer {
+            background-color: #3a9232;
+            color: white;
+            text-decoration: none;
+            padding: 12px 45px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .logout-btn-footer:hover {
+            background-color: #cc3300;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="header">
+            <div class="header-top">
+                <nav class="nav-group">
+                    <a href="contact.html" class="contact-link">contact</a>
+                </nav>
+                <a href="login.html" class="log-out-pill">log out</a>
+            </div>
+
+            <div class="header-bottom">
+                <a href="product.html" class="home-link">BACK TO HOME</a>
+                <div class="user-profile">
+                    <span class="user-name">jean damour</span>
+                    <div class="user-icon">👤</div>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <h1 class="category-title">scanners</h1>
+
+            <div class="product-grid">
+                <div class="product-item">
+                    <div class="img-container">
+                        <img src="C:\Users\RP\Documents\image in html\n1.jpg" alt="Flatbed Scanner">
+                    </div>
+                    <div class="price-bar">420,000f</div>
+                </div>
+
+                <div class="product-item">
+                    <div class="img-container">
+                        <img src="C:\Users\RP\Documents\image in html\n2.jpg" alt="Document Scanner">
+                    </div>
+                    <div class="price-bar">370,000f</div>
+                </div>
+
+                <div class="product-item">
+                    <div class="img-container">
+                        <img src="C:\Users\RP\Documents\image in html\n3.jpg" alt="Professional Scanner">
+                    </div>
+                    <div class="price-bar">540,000f</div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <a href="login.html" class="logout-btn-footer">log out</a>
+        </footer>
+    </div>
+
+</body>
+</html>

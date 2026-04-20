@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account - Electronic Devices Shop</title>
+
+  <style>
+    /* Reset and Base Styling */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      /* Matching your green brand identity with a professional gradient */
+      background: linear-gradient(135deg, #2f8f2f 0%, #1a531a 100%);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    /* Centered Registration Card */
+    .register-card {
+      width: 100%;
+      max-width: 480px; /* Slightly wider than login for comfort */
+      background: #fdfdfd;
+      border-radius: 25px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+      padding: 50px 40px;
+      text-align: center;
+      animation: fadeInScale 0.5s ease-out;
+    }
+
+    .register-card h1 {
+      color: #3aa33a;
+      font-size: 2.4rem;
+      font-style: italic;
+      font-weight: 600;
+      margin-bottom: 8px;
+      text-transform: lowercase;
+    }
+
+    .subtitle {
+      color: #666;
+      font-size: 0.95rem;
+      margin-bottom: 35px;
+    }
+
+    /* Form and Input Styling */
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .register-card input {
+      width: 100%;
+      padding: 14px 22px;
+      border-radius: 30px;
+      border: 1px solid #ddd;
+      outline: none;
+      font-size: 15px;
+      background-color: #f5f5f5;
+      transition: all 0.3s;
+    }
+
+    .register-card input:focus {
+      border-color: #3aa33a;
+      background-color: #ffffff;
+      box-shadow: 0 0 8px rgba(58, 163, 58, 0.2);
+    }
+
+    /* Button Styling */
+    .btn-register {
+      width: 100%;
+      padding: 14px;
+      margin-top: 10px;
+      border-radius: 30px;
+      border: none;
+      background: #2f8f2f;
+      color: white;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      box-shadow: 0 5px 15px rgba(47, 143, 47, 0.3);
+    }
+
+    .btn-register:hover {
+      background: #267a26;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(47, 143, 47, 0.4);
+    }
+
+    .btn-register a {
+      color: white;
+      text-decoration: none;
+      display: block;
+    }
+
+    /* Links and Navigation */
+    .bottom-text {
+      margin-top: 35px;
+      font-size: 1rem;
+      color: #2f8f2f;
+    }
+
+    .bottom-text a {
+      color: #00bcd4;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .bottom-text a:hover {
+      text-decoration: underline;
+    }
+
+    /* Back Button for Full Screen */
+    .back-btn {
+      position: fixed;
+      top: 25px;
+      left: 25px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(8px);
+      color: white;
+      padding: 10px 25px;
+      font-style: italic;
+      text-decoration: none;
+      border-radius: 50px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      transition: background 0.3s;
+      font-size: 0.9rem;
+    }
+
+    .back-btn:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Entrance Animation */
+    @keyframes fadeInScale {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="login.html" class="back-btn">← back</a>
+
+  <div class="register-card">
+    <h1>create account</h1>
+    <p class="subtitle">Join our community and shop for the best devices</p>
+
+    <form>
+      <div class="form-group">
+        <input type="text" placeholder="full name" required>
+      </div>
+      <div class="form-group">
+        <input type="email" placeholder="email address" required>
+      </div>
+      <div class="form-group">
+        <input type="password" placeholder="create password" required>
+      </div>
+      
+      <button type="submit" class="btn-register">
+        <a href="login.html">register</a>
+      </button>
+    </form>
+
+    <div class="bottom-text">
+      i have account? <a href="login.html">login</a>
+    </div>
+  </div>
+
+</body>
+</html>

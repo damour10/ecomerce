@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronic Devices Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:ital,wght@0,400;1,600&display=swap" rel="stylesheet">
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f4;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Container expands to full width on desktop */
+        .container {
+            background-color: white;
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 0 40px rgba(0,0,0,0.05);
+        }
+
+        /* Full Width Header */
+        .header {
+            background-color: #3a9232;
+            color: white;
+            padding: 40px 80px; /* Wider padding for desktop */
+            display: flex;
+            justify-content: space-between; /* Separates text and profile to opposite sides */
+            align-items: center;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+        }
+
+        .user-profile {
+            display: flex;
+            flex-direction: row; /* Horizontal profile for desktop */
+            align-items: center;
+            gap: 15px;
+            font-size: 1.1rem;
+            order: 2; /* Moves profile to the right */
+        }
+
+        .user-icon {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(5px);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .hero-text {
+            text-align: left;
+            order: 1; /* Moves greeting to the left */
+        }
+
+        .greeting {
+            font-style: italic;
+            font-size: 2rem;
+            margin-bottom: 5px;
+            opacity: 0.9;
+        }
+
+        .hero-text h1 {
+            font-style: italic;
+            font-weight: 400;
+            font-size: 2.5rem;
+            line-height: 1.2;
+            text-transform: capitalize;
+        }
+
+        /* Main Grid Navigation */
+        .content {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 80px;
+        }
+
+        /* Button group becomes a 2x2 grid for full screen */
+        .button-group {
+            width: 100%;
+            max-width: 1000px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* Two columns */
+            gap: 25px;
+        }
+
+        .btn {
+            background-color: #ffffff;
+            color: #3a9232;
+            text-decoration: none;
+            text-align: center;
+            padding: 30px; /* Larger padding for desktop click areas */
+            border-radius: 15px;
+            font-size: 1.4rem;
+            font-weight: 600;
+            border: 3px solid #3a9232;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .btn:hover {
+            background-color: #3a9232;
+            color: white;
+            transform: scale(1.03);
+            box-shadow: 0 10px 30px rgba(58, 146, 50, 0.15);
+        }
+
+        /* Logout Positioning */
+        .footer {
+            padding: 40px 0;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .btn-logout {
+            background-color: #3a9232;
+            color: white;
+            text-decoration: none;
+            padding: 15px 60px;
+            border-radius: 50px 0 0 50px; 
+            font-size: 1.3rem;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-logout:hover {
+            background-color: #cc3300;
+            padding-right: 80px;
+        }
+
+        /* Responsive adjustment for medium screens */
+        @media (max-width: 800px) {
+            .button-group {
+                grid-template-columns: 1fr;
+            }
+            .header {
+                flex-direction: column;
+                text-align: center;
+                padding: 30px;
+            }
+            .user-profile {
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <div class="hero-text">
+                <p class="greeting">hello!!</p>
+                <h1>welcome to your electronic devices shop</h1>
+            </div>
+
+            <div class="user-profile">
+                <span class="username">jean damour</span>
+                <div class="user-icon">👤</div>
+            </div>
+        </header>
+
+        <main class="content">
+            <nav class="button-group">
+                <a href="desktopandlaptop.html" class="btn">Laptop and Desktop</a>
+                <a href="printer.html" class="btn">Printers</a>
+                <a href="scanner.html" class="btn">Scanners</a>
+                <a href="smartphone.html" class="btn">Smartphones</a>
+            </nav>
+        </main>
+
+        <footer class="footer">
+            <a href="login.html" class="btn-logout">Logout</a>
+        </footer>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartphone Shop for smartphone</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f4;
+            display: flex;
+            justify-content: center;
+        }
+
+        .app-container {
+            background-color: white;
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 0 30px rgba(0,0,0,0.05);
+        }
+
+        /* Desktop Header */
+        .header {
+            background-color: #3a9232;
+            color: white;
+            padding: 20px 60px;
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            font-style: italic;
+            font-size: 1.1rem;
+            transition: opacity 0.3s;
+        }
+
+        .log-out-pill {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 8px 25px;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .log-out-pill:hover {
+            background-color: #cc3300;
+        }
+
+        .header-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .home-link {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            border: 1px solid white;
+            padding: 5px 15px;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+
+        .home-link:hover {
+            background: white;
+            color: #3a9232;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .user-icon {
+            background: white;
+            color: #3a9232;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2rem;
+        }
+
+        /* Main Content */
+        .content {
+            padding: 60px;
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .page-title {
+            color: #3a9232;
+            font-weight: normal;
+            font-style: italic;
+            font-size: 2.8rem;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 15px;
+        }
+
+        /* Desktop Grid - 4 Columns */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .product-card {
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .image-box {
+            border: 1px solid #eeeeee;
+            background-color: #fafafa;
+            height: 300px; /* Taller for desktop */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 15px;
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .image-box img {
+            max-width: 70%;
+            max-height: 70%;
+            object-fit: contain;
+        }
+
+        .price-tag {
+            background-color: #3a9232;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(58, 146, 50, 0.15);
+        }
+
+        .footer {
+            padding: 40px 60px;
+            display: flex;
+            justify-content: flex-end;
+            margin-top: auto;
+        }
+
+        .footer-logout-btn {
+            background-color: #3a9232;
+            color: white;
+            text-decoration: none;
+            padding: 12px 40px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .footer-logout-btn:hover {
+            background-color: #cc3300;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="header">
+            <div class="header-top">
+                <nav class="nav-links">
+                    <a href="contact.html" class="nav-link">contact</a>
+                </nav>
+                <a href="login.html" class="log-out-pill">log out</a>
+            </div>
+
+            <div class="header-bottom">
+                <a href="product.html" class="home-link">BACK TO HOME</a>
+                
+                <div class="user-info">
+                    <span>jean damour</span>
+                    <div class="user-icon">👤</div>
+                </div>
+            </div>
+        </header>
+
+        <main class="content">
+            <h1 class="page-title">smartphone</h1>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="image-box">
+                        <img src="C:\Users\RP\Documents\image in html\s1.jpg" alt="iPhone Purple">
+                    </div>
+                    <div class="price-tag">200,000f</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="image-box">
+                        <img src="C:\Users\RP\Documents\image in html\s2.jpg" alt="iPhone Gold">
+                    </div>
+                    <div class="price-tag">280,000f</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="image-box">
+                        <img src="C:\Users\RP\Documents\image in html\s3.jpg" alt="Galaxy S25 Ultra">
+                    </div>
+                    <div class="price-tag">300,000f</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="image-box">
+                        <img src="C:\Users\RP\Documents\image in html\s4.jpg" alt="Moto AI">
+                    </div>
+                    <div class="price-tag">150,000f</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="image-box">
+                        <img src="C:\Users\RP\Documents\image in html\s3.jpg" alt="Infinix">
+                    </div>
+                    <div class="price-tag">97,000f</div>
+                </div>
+
+                <div class="product-card">
+                    <div class="image-box">
+                        <img src="C:\Users\RP\Documents\image in html\s6.jpg" alt="Screen Guard">
+                    </div>
+                    <div class="price-tag">300,000f</div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <a href="login.html" class="footer-logout-btn">log out</a>
+        </footer>
+    </div>
+
+</body>
+</html>
